@@ -1899,6 +1899,7 @@ null	Angel_Blade_Ultimate_edition_[jap+subRus+subEng][RAW][C1CD0DBD].mp4
 7	Aoashi.S02E07.Notes.1080p.NF.WEB-DL.JPN.AAC2.0.H.264.MSubs-ToonsHub.mp4
 8	Aoashi.S02E08.Aim.Higher.1080p.NF.WEB-DL.JPN.AAC2.0.H.264.MSubs-ToonsHub.mp4
 9	Aoashi.S02E09.Premier.League.Match.13.Tokyo.Vans.Youth.1080p.NF.WEB-DL.JPN.AAC2.0.H.264.MSubs-ToonsHub.mp4
+10	Aoashi.S02E10.Collapse.1080p.NF.WEB-DL.JPN.AAC2.0.H.264.MSubs-ToonsHub.mp4
 10	Apocalypse Hotel - 10 [1080P][Bilibili][WEB-DL][AAC AVC][CHS&JP.mp4
 11	Apocalypse Hotel - 11 [1080P][Bilibili][WEB-DL][AAC AVC][CHS&JP].mp4
 12	Apocalypse Hotel - 12 [1080P][Bilibili][WEB-DL][AAC AVC][CHS&JP].mp4
@@ -2236,6 +2237,8 @@ null	Bible_Black_Only_-_Imari_Rape_Scene_[x264][2C2EB5AF].mp4
 7	Blue.Box.S02E07.I.Need.to.Tell.You.Something.1080p.NF.WEB-DL.DUAL.DDP5.1.H.264.MSubs-ToonsHub.mp4
 8	Blue.Box.S02E08.January.4.1080p.AMZN.WEB-DL.DUAL.DDP2.0.H.264.MSubs-ToonsHub.mp4
 8	Blue.Box.S02E08.January.4.1080p.NF.WEB-DL.DUAL.DDP5.1.H.264.MSubs-ToonsHub.mp4
+9	Blue.Box.S02E09.Lets.Keep.It.a.Secret.1080p.AMZN.WEB-DL.DUAL.DDP2.0.H.264.MSubs-ToonsHub.mp4
+9	Blue.Box.S02E09.Lets.Keep.It.a.Secret.1080p.NF.WEB-DL.DUAL.DDP5.1.H.264.MSubs-ToonsHub.mp4
 null	Bodacious.Space.Pirates.The.Movie.Abyss.Of.Hyperspace.2014.BluRay.1080p.AAC.x264-MGRT.mp4
 1	Body_Jack_-_Tanoshii_Yutai_Ridatsu_-_1_-_Episode_1_(765EA368).mp4
 1	Boku 01.mp4
@@ -3015,6 +3018,8 @@ null	Doraemon.the.Movie.2017.HKG.BluRay.1080p.DD5.1.3Audio.x264-CHD.mp4
 7	Dragon.Ball.Super.Beerus.S01E07.Resurrection.F.1080p.CR.WEB-DL.JPN.AAC2.0.H.264.MSubs-ToonsHub.mp4
 8	Dragon.Ball.Super.Beerus.S01E08.1080p.CR.WEB-DL.JPN.AAC2.0.H.264.MSubs-ToonsHub.mp4
 8	Dragon.Ball.Super.Beerus.S01E08.1080p.iQ.WEB-DL.JPN.AAC2.0.H.264.MSubs-ToonsHub.mp4
+9	Dragon.Ball.Super.Beerus.S01E09.1080p.CR.WEB-DL.JPN.AAC2.0.H.264.MSubs-ToonsHub.mp4
+9	Dragon.Ball.Super.Beerus.S01E09.1080p.iQ.WEB-DL.JPN.AAC2.0.H.264.MSubs-ToonsHub.mp4
 1	Dragonaut The Resonance - 01.mp4
 2	Dragonaut The Resonance - 02.mp4
 3	Dragonaut The Resonance - 03.mp4
@@ -3765,6 +3770,7 @@ null	HKG_.hack_G.U._Returner_DVDRip_OVA_BIG5_.mp4
 7	HOTEL.INHUMANS.S02E07.Motorcycle.Diaries.1.1080p.CR.WEB-DL.JPN.AAC2.0.H.264.MSubs-ToonsHub.mp4
 8	HOTEL.INHUMANS.S02E08.Motorcycle.Diaries.2.1080p.CR.WEB-DL.JPN.AAC2.0.H.264.MSubs-ToonsHub.mp4
 9	HOTEL.INHUMANS.S02E09.Wandering.Bird.1080p.CR.WEB-DL.JPN.AAC2.0.H.264.MSubs-ToonsHub.mp4
+10	HOTEL.INHUMANS.S02E10.Birthday.Song.1.1080p.CR.WEB-DL.JPN.AAC2.0.H.264.MSubs-ToonsHub.mp4
 1	Haibaras.Teenage.New.Game.S01E01.The.Gray.Boys.Plan.For.a.Colorful.Adolescence.1080p.CR.WEB-DL.AAC2.0.H.264-VARYG.mp4
 2	Haibaras.Teenage.New.Game.S01E02.Dreamlike.Days.1080p.CR.WEB-DL.AAC2.0.H.264-VARYG.mp4
 3	Haibaras.Teenage.New.Game.S01E03.Perfect.Behavior.1080p.CR.WEB-DL.AAC2.0.H.264-VARYG.mp4
@@ -6462,6 +6468,8 @@ null	Sword Art Online Ordinal Scale (2017).mp4
 8	TANK.CHAIR.S01E08.1080p.AMZN.WEB-DL.DUAL.DDP5.1.H.265.MSubs-ToonsHub.mp4
 9	TANK.CHAIR.S01E09.1080p.AMZN.WEB-DL.DUAL.DDP5.1.H.265.MSubs-ToonsHub.mp4
 9	TANK.CHAIR.S01E09.1080p.AMZN.WEB-DL.MULTi.DDP5.1.H.264.MSubs-ToonsHub.mp4
+10	TANK.CHAIR.S01E10.1080p.AMZN.WEB-DL.DUAL.DDP5.1.H.265.MSubs-ToonsHub.mp4
+10	TANK.CHAIR.S01E10.1080p.AMZN.WEB-DL.MULTi.DDP5.1.H.264.MSubs-ToonsHub.mp4
 null	THE UROTSUKI 第1章.mp4
 null	THE UROTSUKI 第2章.mp4
 null	THE UROTSUKI 第3章.mp4
@@ -6967,6 +6975,8 @@ null	Uchuu_kaizoku_Sara_-_Bonus_[9145B540].mp4
 8	Umayuru.S03E08.Save.Us.PR.Heroes.1080p.YT.WEB-DL.JPN.AAC2.0.H.264.MSubs-ToonsHub.mp4
 9	Umayuru.S03E09.A.Water.Slide.Slipup.1080p.YT.WEB-DL.JPN.AAC2.0.VP9.MSubs-ToonsHub.mp4
 10	Umayuru.S03E10.DOLLS.1080p.YT.WEB-DL.JPN.AAC2.0.VP9.MSubs-ToonsHub.mp4
+11	Umayuru.S03E11.Treasure.Hunt.at.Tracen.1080p.YT.WEB-DL.JPN.AAC2.0.VP9.MSubs-ToonsHub.mp4
+11	Umayuru.S03E11.Treasure.Hunt.at.Tracen.1080p.YT.WEB-DL.UND.AAC2.0.H.264-ToonsHub.mp4
 8	Uncle from Another World - S01E08 - 1080p WEB H.264 -NanDesuKa (DSNP).mp4
 1	Unused Movie Collection Vol 1.mp4
 2	Unused Movie Collection Vol 2.mp4
@@ -9353,6 +9363,7 @@ null	[20261129][mJs4Az0-GZc][【アニメ】ホロぐらにしぐれういが出
 114	[20261203][pj41oa9VtoU][【公式】『ちいかわ』第111～114話「「すき焼き」編」※1週間限定配信＜12⧸11 (金)AM7_59まで＞].mp4
 87	[20261205][GXBvw38eFnU][【公式】TVアニメ『コウペンちゃん』 第87話 「ビリビリバチン！」].mp4
 95	[20261205][fPmtsiS0t5s][アニメ『おでかけ子ザメ』第95話「さめの天使」].mp4
+null	[20261206][OzpwCns-Lrw][【アニメ】存在しない祭りを作ろう！].mp4
 2	[20605][あんてきぬすっ]OVAヤリチン家庭教師ネトリ報告 ＃2(No Watermark).mp4
 1	[20605][ばにぃうぉ～か～]OVA義姉はヤンママ授乳中 ＃1(No Watermark).mp4
 null	[20626][PoRO]姫様LOVEライフ！ 自虐オ姫・ラティ～好奇に微睡むおねだりボディ～(No Watermark).mp4
@@ -10274,6 +10285,8 @@ null	[5月新番][魔穗字幕组][主治医の淫謀][後編][704x396].mp4
 6	[64bitsub][Dark Summoner to Dekiteiru][06][1920x1080][AVC_AAC][CHT].mp4
 7	[64bitsub][Dark Summoner to Dekiteiru][07][1920x1080][AVC_AAC][CHT].mp4
 8	[64bitsub][Dark Summoner to Dekiteiru][08][1920x1080][AVC_AAC][CHT].mp4
+9	[64bitsub][Dark Summoner to Dekiteiru][09][1920x1080][AVC_AAC][CHT].mp4
+10	[64bitsub][Dark Summoner to Dekiteiru][10][1920x1080][AVC_AAC][CHT].mp4
 1	[64bitsub][Detective Conan - Hannin no Hanzawa-san][01][1920x1080][AVC_AAC][CHT].mp4
 2	[64bitsub][Detective Conan - Hannin no Hanzawa-san][02][1920x1080][AVC_AAC][CHT].mp4
 3	[64bitsub][Detective Conan - Hannin no Hanzawa-san][03][1920x1080][AVC_AAC][CHT].mp4
@@ -12630,6 +12643,7 @@ null	[ANi] D4DJ Double Mix - 特別篇 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 7	[ANi] 一覺醒來就有了最強裝備跟太空船 決定以自家獨棟建築為目標當傭兵自由過活 - 07 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 8	[ANi] 一覺醒來就有了最強裝備跟太空船 決定以自家獨棟建築為目標當傭兵自由過活 - 08 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 9	[ANi] 一覺醒來就有了最強裝備跟太空船 決定以自家獨棟建築為目標當傭兵自由過活 - 09 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
+10	[ANi] 一覺醒來就有了最強裝備跟太空船 決定以自家獨棟建築為目標當傭兵自由過活 - 10 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 1	[ANi] 七魔劍支配天下 - 01 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 2	[ANi] 七魔劍支配天下 - 02 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 3	[ANi] 七魔劍支配天下 - 03 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
@@ -13057,6 +13071,7 @@ null	[ANi] D4DJ Double Mix - 特別篇 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 7	[ANi] 來自遠方 - 07 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 8	[ANi] 來自遠方 - 08 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 9	[ANi] 來自遠方 - 09 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
+10	[ANi] 來自遠方 - 10 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 1	[ANi] 保齡球少女！ - 01 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 2	[ANi] 保齡球少女！ - 02 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 3	[ANi] 保齡球少女！ - 03 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
@@ -13820,6 +13835,7 @@ null	[ANi] 劇場版 關於我轉生變成史萊姆這檔事 蒼海之淚篇 - �
 6	[ANi] 和沒有信徒的女神大人一起攻略異世界 - 06 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 7	[ANi] 和沒有信徒的女神大人一起攻略異世界 - 07 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 8	[ANi] 和沒有信徒的女神大人一起攻略異世界 - 08 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
+9	[ANi] 和沒有信徒的女神大人一起攻略異世界 - 09 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 1	[ANi] 和雨．和你 - 01 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 2	[ANi] 和雨．和你 - 02 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 3	[ANi] 和雨．和你 - 03 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
@@ -14237,6 +14253,7 @@ null	[ANi] 在地下城尋求邂逅是否搞錯了什麼 第四季 - 特別篇 [
 45	[ANi] 夜櫻家大作戰 第二季 - 45 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 46	[ANi] 夜櫻家大作戰 第二季 - 46 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 47	[ANi] 夜櫻家大作戰 第二季 - 47 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
+48	[ANi] 夜櫻家大作戰 第二季 - 48 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 3	[ANi] 夢想成為魔法少女 [年齡限制版] - 03 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 4	[ANi] 夢想成為魔法少女 [年齡限制版] - 04 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 5	[ANi] 夢想成為魔法少女 [年齡限制版] - 05 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
@@ -14257,6 +14274,7 @@ null	[ANi] 在地下城尋求邂逅是否搞錯了什麼 第四季 - 特別篇 [
 7	[ANi] 大叔喜歡可愛小玩意 - 07 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 8	[ANi] 大叔喜歡可愛小玩意 - 08 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 9	[ANi] 大叔喜歡可愛小玩意 - 09 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
+10	[ANi] 大叔喜歡可愛小玩意 - 10 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 1	[ANi] 大小姐和看門犬 - 01 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 2	[ANi] 大小姐和看門犬 - 02 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 3	[ANi] 大小姐和看門犬 - 03 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
@@ -16997,6 +17015,7 @@ null	[ANi] 桃源暗鬼：日光·華嚴瀑布篇 - 特別篇 [1080P][Baha][WEB-
 7	[ANi] 極致軟弱千金小姐，不小心答應了精明未婚夫的賭局 - 07 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 8	[ANi] 極致軟弱千金小姐，不小心答應了精明未婚夫的賭局 - 08 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 9	[ANi] 極致軟弱千金小姐，不小心答應了精明未婚夫的賭局 - 09 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
+10	[ANi] 極致軟弱千金小姐，不小心答應了精明未婚夫的賭局 - 10 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 2	[ANi] 極速星舞 - 02 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 3	[ANi] 極速星舞 - 03 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 4	[ANi] 極速星舞 - 04 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
@@ -17257,6 +17276,7 @@ null	[ANi] 機動戰士鋼彈 水星的魔女 - 特別篇 [1080P][Baha][WEB-DL][
 20	[ANi] 殺手旅店 - 20 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 21	[ANi] 殺手旅店 - 21 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 22	[ANi] 殺手旅店 - 22 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
+23	[ANi] 殺手旅店 - 23 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 1	[ANi] 殺手青春 - 01 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 2	[ANi] 殺手青春 - 02 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 3	[ANi] 殺手青春 - 03 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
@@ -19924,6 +19944,7 @@ null	[ANi] 總之就是很可愛～制服～（僅限港澳台地區） - OVA [1
 32	[ANi] 轉生貴族憑鑑定技能扭轉人生 第三季 - 32 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 33	[ANi] 轉生貴族憑鑑定技能扭轉人生 第三季 - 33 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 34	[ANi] 轉生貴族憑鑑定技能扭轉人生 第三季 - 34 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
+35	[ANi] 轉生貴族憑鑑定技能扭轉人生 第三季 - 35 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 13	[ANi] 轉生貴族憑鑑定技能扭轉人生 第二季 - 13 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 14	[ANi] 轉生貴族憑鑑定技能扭轉人生 第二季 - 14 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 15	[ANi] 轉生貴族憑鑑定技能扭轉人生 第二季 - 15 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
@@ -20284,6 +20305,7 @@ null	[ANi] 總之就是很可愛～制服～（僅限港澳台地區） - OVA [1
 19	[ANi] 鑽石王牌 act2 第二季 - 19 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 20	[ANi] 鑽石王牌 act2 第二季 - 20 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 21	[ANi] 鑽石王牌 act2 第二季 - 21 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
+22	[ANi] 鑽石王牌 act2 第二季 - 22 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 13	[ANi] 間諜教室 - 13 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 14	[ANi] 間諜教室 - 14 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 15	[ANi] 間諜教室 - 15 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
@@ -20976,6 +20998,7 @@ null	[ANi] 關於我轉生變成史萊姆這檔事劇場版 紅蓮之絆篇 - �
 19	[ANi] 魔法姊妹露露特莉莉 - 19 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 20	[ANi] 魔法姊妹露露特莉莉 - 20 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 21	[ANi] 魔法姊妹露露特莉莉 - 21 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
+22	[ANi] 魔法姊妹露露特莉莉 - 22 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 1	[ANi] 魔法姊妹露露特莉莉 [特別篇] - 01 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 1	[ANi] 魔法少女奈葉 EXCEEDS Gun Blaze Vengeance - 01 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 2	[ANi] 魔法少女奈葉 EXCEEDS Gun Blaze Vengeance - 02 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
@@ -44921,6 +44944,7 @@ null	[Dymy][Yowamushi Pedal Re Ride][BIG5][1280X720].mp4
 31	[Dynamis One] Ao no Hako Season 2 - 31 (ABEMA 1920x1080 AVC AAC MKV) [8ECD9119].mp4
 32	[Dynamis One] Ao no Hako Season 2 - 32 (ABEMA 1920x1080 AVC AAC MKV) [C41EDA00].mp4
 33	[Dynamis One] Ao no Hako Season 2 - 33 (ABEMA 1920x1080 AVC AAC MKV) [AA8C8598].mp4
+34	[Dynamis One] Ao no Hako Season 2 - 34 (ABEMA 1920x1080 AVC AAC MKV) [6D81EFC0].mp4
 1	[Dynamis One] Aoki Denshou Welsh & Shedar - 01 (ABEMA 1920x1080 AVC AAC MKV) [CABF04E2].mp4
 2	[Dynamis One] Aoki Denshou Welsh & Shedar - 02 (ABEMA 1920x1080 AVC AAC MKV) [39BF2447].mp4
 3	[Dynamis One] Aoki Denshou Welsh & Shedar - 03 (ABEMA 1920x1080 AVC AAC MKV) [544A1657].mp4
@@ -45343,6 +45367,8 @@ null	[Dymy][Yowamushi Pedal Re Ride][BIG5][1280X720].mp4
 21	[Dynamis One] Hotel Inhumans 2nd Season - 21 (Baha 1920x1080 AVC AAC MP4) [3612F257].mp4
 22	[Dynamis One] Hotel Inhumans 2nd Season - 22 (ABEMA 1920x1080 AVC AAC MKV) [BC25AEDC].mp4
 22	[Dynamis One] Hotel Inhumans 2nd Season - 22 (Baha 1920x1080 AVC AAC MP4) [BC32A231].mp4
+23	[Dynamis One] Hotel Inhumans 2nd Season - 23 (ABEMA 1920x1080 AVC AAC MKV) [9109F482].mp4
+23	[Dynamis One] Hotel Inhumans 2nd Season - 23 (Baha 1920x1080 AVC AAC MP4) [C55EB167].mp4
 21	[Dynamis One] Ishura 2nd Season - 21 (ABEMA 1920x1080 AVC AAC MP4) [3503353F].mp4
 22	[Dynamis One] Ishura 2nd Season - 22 (ABEMA 1920x1080 AVC AAC MP4) [6AB85C58].mp4
 23	[Dynamis One] Ishura 2nd Season - 23 (ABEMA 1920x1080 AVC AAC MP4) [A68CAADF].mp4
@@ -45456,6 +45482,7 @@ null	[Dymy][Yowamushi Pedal Re Ride][BIG5][1280X720].mp4
 8	[Dynamis One] Juuou Mujin Dandivine - 08 (ABEMA 1280x720 AVC AAC MKV) [4D6ED476].mp4
 8	[Dynamis One] Juuou Mujin Dandivine - 08 (Baha 1920x1080 AVC AAC MP4) [2505EDA4].mp4
 8	[Dynamis One] Juuou Mujin Dandivine - 08 (CR 1920x1080 AVC AAC MKV) [B58EDB43].mp4
+9	[Dynamis One] Juuou Mujin Dandivine - 09 (ABEMA 1280x720 AVC AAC MKV) [08C01465].mp4
 9	[Dynamis One] Juuou Mujin Dandivine - 09 (Baha 1920x1080 AVC AAC MP4) [A0A4C747].mp4
 9	[Dynamis One] Juuou Mujin Dandivine - 09 (CR 1920x1080 AVC AAC MKV) [211CB056].mp4
 1	[Dynamis One] Kanojo no Tomodachi - 01 (ABEMA 1920x1080 AVC AAC MKV) [5A3A5170].mp4
@@ -45750,6 +45777,7 @@ null	[Dymy][Yowamushi Pedal Re Ride][BIG5][1280X720].mp4
 40	[Dynamis One] Meitantei Precure! - 40 (ABEMA 1920x1080 AVC AAC MKV) [13DE2C98].mp4
 41	[Dynamis One] Meitantei Precure! - 41 (ABEMA 1920x1080 AVC AAC MKV) [FCD570E1].mp4
 42	[Dynamis One] Meitantei Precure! - 42 (ABEMA 1920x1080 AVC AAC MKV) [97CF9F60].mp4
+43	[Dynamis One] Meitantei Precure! - 43 (ABEMA 1920x1080 AVC AAC MKV) [940F93AA].mp4
 1	[Dynamis One] Miru -  Watashi no Mirai - 01 (ABEMA 1920x1080 AVC AAC MP4) [51900EC1].mp4
 2	[Dynamis One] Miru -  Watashi no Mirai - 02 (ABEMA 1920x1080 AVC AAC MP4) [85063FF2].mp4
 3	[Dynamis One] Miru -  Watashi no Mirai - 03 (ABEMA 1920x1080 AVC AAC MP4) [980839B7].mp4
@@ -46013,7 +46041,9 @@ null	[Dynamis One] NEET Kunoichi to Nazeka Dousei Hajimemashita - Ex.02 (ABEMA 1
 8	[Dynamis One] Tempal: Item no Chikara - 08 (CR 1920x1080 AVC AAC MKV) [645211BA].mp4
 9	[Dynamis One] Tempal: Item no Chikara - 09 (ABEMA 1920x1080 AVC AAC MKV) [7B384967].mp4
 9	[Dynamis One] Tempal: Item no Chikara - 09 (CR 1920x1080 AVC AAC MKV) [8C6A83F0].mp4
+10	[Dynamis One] Tempal: Item no Chikara - 10 (ABEMA 1920x1080 AVC AAC MKV) [C1765CC0].mp4
 10	[Dynamis One] Tempal: Item no Chikara - 10 (CR 1920x1080 AVC AAC MKV) [F04BB1DA].mp4
+11	[Dynamis One] Tempal: Item no Chikara - 11 (CR 1920x1080 AVC AAC MKV) [90490546].mp4
 1	[Dynamis One] Tenbin - 01 (CR 1920x1080 AVC AAC MKV) [B83A8D55].mp4
 2	[Dynamis One] Tenbin - 02 (CR 1920x1080 AVC AAC MKV) [7046FA46].mp4
 3	[Dynamis One] Tenbin - 03 (CR 1920x1080 AVC AAC MKV) [1DF5A69D].mp4
@@ -49107,6 +49137,7 @@ null	[FLsnow&TGTDS][Eden_of_The_East][Promotion_Video][BDrip][1080p][AVC_AAC].mp
 49	[FLsnow.feat.PO][Himitsu_no_Aipri][720P][S2E49][CHT].mp4
 50	[FLsnow.feat.PO][Himitsu_no_Aipri][720P][S2E50][CHT].mp4
 51	[FLsnow.feat.PO][Himitsu_no_Aipri][720P][S2E51_END][CHT].mp4
+36	[FLsnow.feat.PO][Onegai_Aipri][1080P][36][CHT].mp4
 1	[FLsnow.feat.PO][Onegai_Aipri][720P][01][CHT].mp4
 2	[FLsnow.feat.PO][Onegai_Aipri][720P][02][CHT].mp4
 3	[FLsnow.feat.PO][Onegai_Aipri][720P][03][CHT].mp4
@@ -50320,6 +50351,7 @@ null	[FLsnow][Sayoasa][HEVC_AAC][1080p][zh-Hant].mp4
 41	[FLsnow][Star-Detective_Precure][41][CHT][720p].mp4
 42	[FLsnow][Star-Detective_Precure][42][CHT][720p].mp4
 43	[FLsnow][Star-Detective_Precure][43][CHT][720p].mp4
+44	[FLsnow][Star-Detective_Precure][44][CHT][1080p].mp4
 1	[FLsnow][Star☆Twinkle_Precure][01][CHT].mp4
 2	[FLsnow][Star☆Twinkle_Precure][02][CHT].mp4
 3	[FLsnow][Star☆Twinkle_Precure][03][CHT].mp4
@@ -135368,6 +135400,7 @@ null	[Sakurato] Pretty Derby Beginning of a New Era [AVC-8bit 1080p AAC][CHT].mp
 9	[Sakurato] Steel Ball Run： JoJo no Kimyou na Bouken [09][AVC-8bit 1080P AAC][CHT].mp4
 10	[Sakurato] Steel Ball Run： JoJo no Kimyou na Bouken [10][AVC-8bit 1080P AAC][CHT].mp4
 11	[Sakurato] Steel Ball Run： JoJo no Kimyou na Bouken [11][AVC-8bit 1080P AAC][CHT].mp4
+12	[Sakurato] Steel Ball Run： JoJo no Kimyou na Bouken [12][AVC-8bit 1080P AAC][CHT].mp4
 1	[Sakurato] Steel Ball Run：JoJo no Kimyou na Bouken [01][AVC-8bit 1080p AAC][CHT].mp4
 1	[Sakurato] Suki na Ko ga Megane wo Wasureta [01][AVC-8bit 1080p AAC][CHT].mp4
 1	[Sakurato] Suki na Ko ga Megane wo Wasureta [01][HEVC-10bit 1080p AAC][CHS&CHT].mp4
@@ -137096,6 +137129,7 @@ null	[Skymoon-Raws] Date A Bullet Movie - zenpen Dead or Bullet [BiliBili][WEB-D
 6	[Skymoon-Raws] Dragon Ball Super：Beerus - 06 [ViuTV][WEB-DL][CHT][SRT][1080p][AVC AAC].mp4
 7	[Skymoon-Raws] Dragon Ball Super：Beerus - 07 [ViuTV][WEB-DL][CHT][SRT][1080p][AVC AAC].mp4
 8	[Skymoon-Raws] Dragon Ball Super：Beerus - 08 [ViuTV][WEB-DL][CHT][SRT][1080p][AVC AAC].mp4
+9	[Skymoon-Raws] Dragon Ball Super：Beerus - 09 [ViuTV][WEB-DL][CHT][SRT][1080p][AVC AAC].mp4
 1	[Skymoon-Raws] Dragonball DaiMa - 01 [ViuTV][WEB-DL][CHT][SRT][1080p][AVC AAC].mp4
 2	[Skymoon-Raws] Dragonball DaiMa - 02 [ViuTV][WEB-DL][CHT][SRT][1080p][AVC AAC].mp4
 3	[Skymoon-Raws] Dragonball DaiMa - 03 [ViuTV][WEB-DL][CHT][SRT][1080p][AVC AAC].mp4
@@ -144801,6 +144835,7 @@ null	[Todokoi] Gekijouban Hibike! Euphonium Todoketai Melody - Movie [BDRip 1920
 6	[Tsukigakirei] Ao no Hako Season 2 - 06 [WebRip 1080P AVC-8bit AAC][CHT&JPN].mp4
 7	[Tsukigakirei] Ao no Hako Season 2 - 07 [WebRip 1080P AVC-8bit AAC][CHT&JPN].mp4
 8	[Tsukigakirei] Ao no Hako Season 2 - 08 [WebRip 1080P AVC-8bit AAC][CHT&JPN].mp4
+9	[Tsukigakirei] Ao no Hako Season 2 - 09 [WebRip 1080P AVC-8bit AAC][CHT&JPN].mp4
 1	[Tsukigakirei] Kanojo no Tomodachi - 01 [WebRip 1080P AVC-8bit AAC][CHT&JPN][Uncencored].mp4
 1	[Tsukigakirei] Kanojo no Tomodachi - 01v2 [WebRip 1080P AVC-8bit AAC][CHS&JPN][Uncencored].mp4
 1	[Tsukigakirei] Kanojo no Tomodachi - 01v3 [WebRip 1080P AVC-8bit AAC][CHS&JPN][Uncencored].mp4
@@ -144812,6 +144847,7 @@ null	[Todokoi] Gekijouban Hibike! Euphonium Todoketai Melody - Movie [BDRip 1920
 7	[Tsukigakirei] Kanojo no Tomodachi - 07 [WebRip 1080P AVC-8bit AAC][CHT&JPN][Uncencored].mp4
 8	[Tsukigakirei] Kanojo no Tomodachi - 08 [WebRip 1080P AVC-8bit AAC][CHT&JPN][Uncencored].mp4
 9	[Tsukigakirei] Kanojo no Tomodachi - 09 [WebRip 1080P AVC-8bit AAC][CHT&JPN][Uncencored].mp4
+10	[Tsukigakirei] Kanojo no Tomodachi - 10 [WebRip 1080P AVC-8bit AAC][CHT&JPN][Uncencored].mp4
 1	[Tsukigakirei] The Lenticulars - 01a [WEBrip 1080P HEVC-10bit AAC][CHS&JPN].mp4
 2	[Tsukigakirei] The Lenticulars - 02a [WEBrip 1080P HEVC-10bit AAC][CHS&JPN].mp4
 3	[Tsukigakirei] The Lenticulars - 03a [WEBrip 1080P HEVC-10bit AAC][CHS&JPN].mp4
@@ -165526,6 +165562,7 @@ null	【1月】我的可爱对黑岩目高不管用 12（完结）.mp4
 41	【2月】名侦探光之美少女！ 41.mp4
 42	【2月】名侦探光之美少女！ 42.mp4
 43	【2月】名侦探光之美少女！ 43.mp4
+44	【2月】名侦探光之美少女！ 44.mp4
 1	【4月】 异世界居酒屋～古都阿伊特力亚的居酒屋阿信～ 01【独家正版】 - 1.01(Av22006522,P1).mp4
 1.1	【4月】 异世界居酒屋～古都阿伊特力亚的居酒屋阿信～ 02【独家正版】 - 1.1(Av22605367,P1).mp4
 5	【4月】 异世界居酒屋～古都阿伊特力亚的居酒屋阿信～ 03【独家正版】  - 1.180426_Nobu_ep05_ep06_release.mp4(Av23236531,P1).mp4
@@ -166274,6 +166311,9 @@ null	【OVA】幕末Rock 湯煙推理劇！溫泉怪事件！.mp4
 22	【SSK字幕组】仓鼠管家Oruchuban Ebichu-22.mp4
 23	【SSK字幕组】仓鼠管家Oruchuban Ebichu-23.mp4
 24	【SSK字幕组】仓鼠管家Oruchuban Ebichu-24.mp4
+3	【TSDM字幕组】[学生会也有洞！][03][MKV][WEB-DL][HEVC 10bit 1080p AAC][简日双语内封][Seitokai ni mo Ana wa Aru!][生徒会にも穴はある！].mp4
+3	【TSDM字幕组】[学生会也有洞！][03][MP4][WEB-DL][AVC 8bit 1080p AAC][简日双语内嵌][Seitokai ni mo Ana wa Aru!][生徒会にも穴はある！].mp4
+3	【TSDM字幕组】[学生会也有洞！][03][MP4][WEB-DL][HEVC 10bit 1080p AAC][简日双语内嵌][Seitokai ni mo Ana wa Aru!][生徒会にも穴はある！].mp4
 1	【TSDM字幕组】[脑洞学生会!][01][MKV][WEB-DL][HEVC 10bit 1080p AAC][简日双语内封]Even the Student Council Has Its Holes!][生徒会にも穴はある!].mp4
 1	【TSDM字幕组】[脑洞学生会!][01][MP4][WEB-DL][AVC 8bit 1080p AAC][简日双语内嵌]Even the Student Council Has Its Holes!][生徒会にも穴はある!].mp4
 1	【TSDM字幕组】[脑洞学生会!][01][MP4][WEB-DL][HEVC 10bit 1080p AAC][简日双语内嵌]Even the Student Council Has Its Holes!][生徒会にも穴はある!].mp4
