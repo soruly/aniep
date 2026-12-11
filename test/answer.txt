@@ -9392,6 +9392,9 @@ null	[20261129][mJs4Az0-GZc][【アニメ】ホロぐらにしぐれういが出
 95	[20261205][fPmtsiS0t5s][アニメ『おでかけ子ザメ』第95話「さめの天使」].mp4
 null	[20261206][OzpwCns-Lrw][【アニメ】存在しない祭りを作ろう！].mp4
 126	[20261207][wAbhvv5Xhbc][【公式】『ちいかわ』第126話「おかし買えたよ」※1週間限定配信＜12⧸15 (火)AM7_59まで＞].mp4
+128	[20261210][g7hpXwAe3FY][【公式】『ちいかわ』第128話「おそろい」※1週間限定配信＜12⧸18 (金)AM7_59まで＞].mp4
+88	[20261210][j1QQl0_3PE8][【＃88】「ぷちきゅあ～Precure Fairies～」].mp4
+131	[20261210][n3Qa_jXZgW8][【公式】『ちいかわ』第126,128～131話「「おっきい討伐」編」※1週間限定配信＜12⧸18 (金)AM7_59まで＞].mp4
 2	[20605][あんてきぬすっ]OVAヤリチン家庭教師ネトリ報告 ＃2(No Watermark).mp4
 1	[20605][ばにぃうぉ～か～]OVA義姉はヤンママ授乳中 ＃1(No Watermark).mp4
 null	[20626][PoRO]姫様LOVEライフ！ 自虐オ姫・ラティ～好奇に微睡むおねだりボディ～(No Watermark).mp4
@@ -11764,6 +11767,7 @@ null	[ANi] D4DJ Double Mix - 特別篇 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 8	[ANi] FX 戰士久留美 - 08 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 9	[ANi] FX 戰士久留美 - 09 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 10	[ANi] FX 戰士久留美 - 10 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
+11	[ANi] FX 戰士久留美 - 11 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 1	[ANi] Fate／strange Fake - 01 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 2	[ANi] Fate／strange Fake - 02 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 3	[ANi] Fate／strange Fake - 03 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
@@ -13386,6 +13390,7 @@ null	[ANi] D4DJ Double Mix - 特別篇 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 7	[ANi] 冰劍的魔術師將要統一世界 2 - 07 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 8	[ANi] 冰劍的魔術師將要統一世界 2 - 08 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 9	[ANi] 冰劍的魔術師將要統一世界 2 - 09 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
+10	[ANi] 冰劍的魔術師將要統一世界 2 - 10 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 1	[ANi] 冰屬性男子與無表情女子 - 01 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 2	[ANi] 冰屬性男子與無表情女子 - 02 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 3	[ANi] 冰屬性男子與無表情女子 - 03 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
@@ -20106,6 +20111,7 @@ null	[ANi] 總之就是很可愛～制服～（僅限港澳台地區） - OVA [1
 21	[ANi] 遭到流放的轉生重騎士憑藉遊戲知識大開無雙 - 21 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 22	[ANi] 遭到流放的轉生重騎士憑藉遊戲知識大開無雙 - 22 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 23	[ANi] 遭到流放的轉生重騎士憑藉遊戲知識大開無雙 - 23 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
+24	[ANi] 遭到流放的轉生重騎士憑藉遊戲知識大開無雙 - 24 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 1	[ANi] 遲早是最強的鍊金術師？ - 01 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 2	[ANi] 遲早是最強的鍊金術師？ - 02 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 3	[ANi] 遲早是最強的鍊金術師？ - 03 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
@@ -20328,6 +20334,7 @@ null	[ANi] 總之就是很可愛～制服～（僅限港澳台地區） - OVA [1
 7	[ANi] 鐵旅！meet with 鐵道少女 - 07 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 8	[ANi] 鐵旅！meet with 鐵道少女 - 08 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 9	[ANi] 鐵旅！meet with 鐵道少女 - 09 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
+10	[ANi] 鐵旅！meet with 鐵道少女 - 10 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 1	[ANi] 鑽石王牌 act2 第二季 - 01 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 2	[ANi] 鑽石王牌 act2 第二季 - 02 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 3	[ANi] 鑽石王牌 act2 第二季 - 03 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
@@ -21358,6 +21365,7 @@ null	[ANi] 魯邦三世 不死身的血族 - 電影 [1080P][Baha][WEB-DL][AAC AV
 8	[ANi] 黑化吧！聖女大人 第二季 - 08 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 9	[ANi] 黑化吧！聖女大人 第二季 - 09 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 10	[ANi] 黑化吧！聖女大人 第二季 - 10 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
+11	[ANi] 黑化吧！聖女大人 第二季 - 11 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 1	[ANi] 黑執事 寄宿學校篇 - 01 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 2	[ANi] 黑執事 寄宿學校篇 - 02 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 3	[ANi] 黑執事 寄宿學校篇 - 03 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
@@ -44926,6 +44934,7 @@ null	[Dymy][Yowamushi Pedal Re Ride][BIG5][1280X720].mp4
 7	[Dynamis One] #Zombie Sagashitemasu - 07 (CR 1920x1080 AVC AAC MKV) [2D48981E].mp4
 8	[Dynamis One] #Zombie Sagashitemasu - 08 (ABEMA 1920x1080 AVC AAC MKV) [B844F988].mp4
 8	[Dynamis One] #Zombie Sagashitemasu - 08 (CR 1920x1080 AVC AAC MKV) [C92442D2].mp4
+9	[Dynamis One] #Zombie Sagashitemasu - 09 (ABEMA 1920x1080 AVC AAC MKV) [723BB113].mp4
 9	[Dynamis One] #Zombie Sagashitemasu - 09 (CR 1920x1080 AVC AAC MKV) [B888D671].mp4
 23	[Dynamis One] 0-saiji Start Dash Monogatari - 23 (ABEMA 1920x1080 AVC AAC MP4) [DFE0E31D].mp4
 24	[Dynamis One] 0-saiji Start Dash Monogatari - 24 (ABEMA 1920x1080 AVC AAC MP4) [58E81D20].mp4
@@ -44981,6 +44990,7 @@ null	[Dymy][Yowamushi Pedal Re Ride][BIG5][1280X720].mp4
 8	[Dynamis One] Ao Ashi Season 2 - 08 (Baha 1920x1080 AVC AAC MP4) [0804393B].mp4
 9	[Dynamis One] Ao Ashi Season 2 - 09 (ABEMA 1920x1080 AVC AAC MKV) [25DA91B0].mp4
 9	[Dynamis One] Ao Ashi Season 2 - 09 (Baha 1920x1080 AVC AAC MP4) [F851F54E].mp4
+10	[Dynamis One] Ao Ashi Season 2 - 10 (ABEMA 1920x1080 AVC AAC MKV) [3137BFBE].mp4
 10	[Dynamis One] Ao Ashi Season 2 - 10 (Baha 1920x1080 AVC AAC MP4) [E86F0D58].mp4
 23	[Dynamis One] Ao no Hako - 23 (ABEMA 1920x1080 AVC AAC MP4) [183164D9].mp4
 24	[Dynamis One] Ao no Hako - 24 (ABEMA 1920x1080 AVC AAC MP4) [D8FCF329].mp4
@@ -134950,6 +134960,8 @@ null	[Sakurato] Pretty Derby Beginning of a New Era [AVC-8bit 1080p AAC][CHT].mp
 7	[Sakurato] Seitokai ni mo Ana wa Aru！ [07][HEVC-10bit 1080P AAC][CHS&CHT].mp4
 8	[Sakurato] Seitokai ni mo Ana wa Aru！ [08][AVC-8bit 1080P AAC][CHT].mp4
 8	[Sakurato] Seitokai ni mo Ana wa Aru！ [08][HEVC-10bit 1080P AAC][CHS&CHT].mp4
+9	[Sakurato] Seitokai ni mo Ana wa Aru！ [09][AVC-8bit 1080P AAC][CHT].mp4
+9	[Sakurato] Seitokai ni mo Ana wa Aru！ [09][HEVC-10bit 1080P AAC][CHS&CHT].mp4
 1	[Sakurato] Shachiku-san wa Youjo Yuurei ni Iyasaretai. [01][AVC-8bit 1080p AAC][CHT].mp4
 1	[Sakurato] Shachiku-san wa Youjo Yuurei ni Iyasaretai. [01][HEVC-10bit 1080p AAC][CHS&CHT].mp4
 2	[Sakurato] Shachiku-san wa Youjo Yuurei ni Iyasaretai. [02][AVC-8bit 1080p AAC][CHT].mp4
@@ -146412,6 +146424,7 @@ null	[UHA-WINGS][Hinako Note][PV][BIG5].mp4
 9	[UHA-WINGS][JoJo's Bizarre Adventure Steel Ball Run][09][1080p HEVC][CHT_JP].mp4
 10	[UHA-WINGS][JoJo's Bizarre Adventure Steel Ball Run][10][1080p HEVC][CHT_JP].mp4
 11	[UHA-WINGS][JoJo's Bizarre Adventure Steel Ball Run][11][1080p HEVC][CHT_JP].mp4
+12	[UHA-WINGS][JoJo's Bizarre Adventure Steel Ball Run][12][1080p HEVC][CHT_JP].mp4
 1	[UHA-WINGS][Kaguya-sama wa Kokurasetai S2][01][x264 1080p][CHT].mp4
 2	[UHA-WINGS][Kaguya-sama wa Kokurasetai S2][02][x264 1080p][CHT].mp4
 3	[UHA-WINGS][Kaguya-sama wa Kokurasetai S2][03][x264 1080p][CHT].mp4
