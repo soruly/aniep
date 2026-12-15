@@ -5417,6 +5417,7 @@ null	Oushitsu Kyoushi Haine The Movie (2019)[Web-DL 1080p AVC AAC][GB][bilibili]
 5	PSYREN.S01E05.Those.Gathered.1080p.CR.WEB-DL.JPN.AAC2.0.H.264.MSubs-ToonsHub.mp4
 6	PSYREN.S01E06.1080p.CR.WEB-DL.JPN.AAC2.0.H.264.MSubs-ToonsHub.mp4
 7	PSYREN.S01E07.Melzez.Door.1080p.CR.WEB-DL.JPN.AAC2.0.H.264.MSubs-ToonsHub.mp4
+8	PSYREN.S01E08.Legacy.News.1080p.CR.WEB-DL.JPN.AAC2.0.H.264.MSubs-ToonsHub.mp4
 1	PV01.mp4
 2	PV02.mp4
 3	PV03.mp4
@@ -9422,6 +9423,7 @@ null	[20261206][OzpwCns-Lrw][【アニメ】存在しない祭りを作ろう！
 96	[20261212][HHcmFr2StvM][アニメ『おでかけ子ザメ』第96話「サメ映画」].mp4
 88	[20261212][kLeyAoSvwEE][【公式】TVアニメ『コウペンちゃん』 第88話 「もやもやなんて、もうええわ〜」].mp4
 null	[20261213][DDf6I90CrNE][【アニメ】中身は大人のまま赤ちゃんに！？親友兼同期にお世話されることになりました].mp4
+137	[20261214][eC6RaYduLLk][【公式】『ちいかわ』第137話「むちゃうマン①」※1週間限定配信＜12⧸22 (火)AM7_59まで＞].mp4
 2	[20605][あんてきぬすっ]OVAヤリチン家庭教師ネトリ報告 ＃2(No Watermark).mp4
 1	[20605][ばにぃうぉ～か～]OVA義姉はヤンママ授乳中 ＃1(No Watermark).mp4
 null	[20626][PoRO]姫様LOVEライフ！ 自虐オ姫・ラティ～好奇に微睡むおねだりボディ～(No Watermark).mp4
@@ -13104,6 +13106,7 @@ null	[ANi] D4DJ Double Mix - 特別篇 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 8	[ANi] 你好，身為魔女的我，被心上人委託製作迷情藥 - 08 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 9	[ANi] 你好，身為魔女的我，被心上人委託製作迷情藥 - 09 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 10	[ANi] 你好，身為魔女的我，被心上人委託製作迷情藥 - 10 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
+11	[ANi] 你好，身為魔女的我，被心上人委託製作迷情藥 - 11 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 1	[ANi] 使人誤解的工房主～關於原英雄隊伍的雜役人員，實際上除了戰鬥能力外全是SSS的故事～ - 01 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 2	[ANi] 使人誤解的工房主～關於原英雄隊伍的雜役人員，實際上除了戰鬥能力外全是SSS的故事～ - 02 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 3	[ANi] 使人誤解的工房主～關於原英雄隊伍的雜役人員，實際上除了戰鬥能力外全是SSS的故事～ - 03 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
@@ -19871,6 +19874,7 @@ null	[ANi] 總之就是很可愛～制服～（僅限港澳台地區） - OVA [1
 8	[ANi] 轉生哥布林有問題嗎？ - 08 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 9	[ANi] 轉生哥布林有問題嗎？ - 09 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 10	[ANi] 轉生哥布林有問題嗎？ - 10 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
+11	[ANi] 轉生哥布林有問題嗎？ - 11 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 1	[ANi] 轉生就是劍 - 01 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 2	[ANi] 轉生就是劍 - 02 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 3	[ANi] 轉生就是劍 - 03 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
@@ -20712,6 +20716,7 @@ null	[ANi] 關於我轉生變成史萊姆這檔事劇場版 紅蓮之絆篇 - �
 8	[ANi] 青之蘆葦 第二季 - 08 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 9	[ANi] 青之蘆葦 第二季 - 09 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 10	[ANi] 青之蘆葦 第二季 - 10 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
+11	[ANi] 青之蘆葦 第二季 - 11 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 1	[ANi] 青之驅魔師 島根啟明結社篇 - 01 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 2	[ANi] 青之驅魔師 島根啟明結社篇 - 02 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 3	[ANi] 青之驅魔師 島根啟明結社篇 - 03 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
@@ -21125,6 +21130,7 @@ null	[ANi] 關於我轉生變成史萊姆這檔事劇場版 紅蓮之絆篇 - �
 8	[ANi] 魔法少女育成計畫 restart - 08 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 9	[ANi] 魔法少女育成計畫 restart - 09 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 10	[ANi] 魔法少女育成計畫 restart - 10 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
+11	[ANi] 魔法少女育成計畫 restart - 11 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 1	[ANi] 魔法科高中的劣等生 第三季 - 01 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 2	[ANi] 魔法科高中的劣等生 第三季 - 02 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 3	[ANi] 魔法科高中的劣等生 第三季 - 03 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
@@ -45045,6 +45051,7 @@ null	[Dymy][Yowamushi Pedal Re Ride][BIG5][1280X720].mp4
 9	[Dynamis One] Ao Ashi Season 2 - 09 (Baha 1920x1080 AVC AAC MP4) [F851F54E].mp4
 10	[Dynamis One] Ao Ashi Season 2 - 10 (ABEMA 1920x1080 AVC AAC MKV) [3137BFBE].mp4
 10	[Dynamis One] Ao Ashi Season 2 - 10 (Baha 1920x1080 AVC AAC MP4) [E86F0D58].mp4
+11	[Dynamis One] Ao Ashi Season 2 - 11 (Baha 1920x1080 AVC AAC MP4) [1099FFC1].mp4
 23	[Dynamis One] Ao no Hako - 23 (ABEMA 1920x1080 AVC AAC MP4) [183164D9].mp4
 24	[Dynamis One] Ao no Hako - 24 (ABEMA 1920x1080 AVC AAC MP4) [D8FCF329].mp4
 25	[Dynamis One] Ao no Hako - 25 (ABEMA 1920x1080 AVC AAC MP4) [1ECC6418].mp4
@@ -48344,6 +48351,7 @@ null	[Erai-raws] Lupin III vs Cats Eye - ONA [1080p AMZN WEB-DL AVC EAC3][MultiS
 5	[Erai-raws] Psyren - 05 [1080p CR WEB-DL AVC AAC][MultiSub][08928B75].mp4
 6	[Erai-raws] Psyren - 06 [1080p CR WEB-DL AVC AAC][MultiSub][B58122D7].mp4
 7	[Erai-raws] Psyren - 07 [1080p CR WEB-DL AVC AAC][MultiSub][AF8F5A93].mp4
+8	[Erai-raws] Psyren - 08 [1080p CR WEB-DL AVC AAC][MultiSub][BA3C2DF0].mp4
 1	[Erai-raws] Rilakkuma to Kaoru-san - 01 [720p HEVC][Multiple Subtitle].mp4
 2	[Erai-raws] Rilakkuma to Kaoru-san - 02 [720p HEVC][Multiple Subtitle].mp4
 3	[Erai-raws] Rilakkuma to Kaoru-san - 03 [720p HEVC][Multiple Subtitle].mp4
@@ -92544,6 +92552,7 @@ null	[Marukazoku][Character_Business_Journal][Chibi_Maruko-chan_Part_B][BIG5][10
 1557	[Marukazoku][Chibi Maruko-chan II][1557][2026.11.22][BIG5][1080P][MP4].mp4
 1558	[Marukazoku][Chibi Maruko-chan II][1558][2026.11.29][BIG5][1080P][MP4].mp4
 1559	[Marukazoku][Chibi Maruko-chan II][1559][2026.12.06][BIG5][1080P][MP4].mp4
+1560	[Marukazoku][Chibi Maruko-chan II][1560][2026.12.13][BIG5][1080P][MP4].mp4
 166	[Marukazoku][Chibi Maruko-chan II][166][1998.03.29][BIG5][1080P][MP4].mp4
 188	[Marukazoku][Chibi Maruko-chan II][188][1998.09.06][BIG5][1080P][MP4].mp4
 199	[Marukazoku][Chibi Maruko-chan II][199][1998.11.29][BIG5][1080P][MP4].mp4
@@ -137295,6 +137304,7 @@ null	[Skymoon-Raws] Date A Bullet Movie - zenpen Dead or Bullet [BiliBili][WEB-D
 7	[Skymoon-Raws] Dragon Ball Super：Beerus - 07 [ViuTV][WEB-DL][CHT][SRT][1080p][AVC AAC].mp4
 8	[Skymoon-Raws] Dragon Ball Super：Beerus - 08 [ViuTV][WEB-DL][CHT][SRT][1080p][AVC AAC].mp4
 9	[Skymoon-Raws] Dragon Ball Super：Beerus - 09 [ViuTV][WEB-DL][CHT][SRT][1080p][AVC AAC].mp4
+10	[Skymoon-Raws] Dragon Ball Super：Beerus - 10 [ViuTV][WEB-DL][CHT][SRT][1080p][AVC AAC].mp4
 1	[Skymoon-Raws] Dragonball DaiMa - 01 [ViuTV][WEB-DL][CHT][SRT][1080p][AVC AAC].mp4
 2	[Skymoon-Raws] Dragonball DaiMa - 02 [ViuTV][WEB-DL][CHT][SRT][1080p][AVC AAC].mp4
 3	[Skymoon-Raws] Dragonball DaiMa - 03 [ViuTV][WEB-DL][CHT][SRT][1080p][AVC AAC].mp4
@@ -158523,6 +158533,7 @@ null	[orion origin] Kin no Kuni Mizu no Kuni [WebRip] [1080p] [H265 AAC] [CHS].m
 8	[orion origin] Tempal：Item no Chikara [08] [1080p] [H265 AAC] [CHT_JPN].mp4
 9	[orion origin] Tempal：Item no Chikara [09] [1080p] [H265 AAC] [CHT_JPN].mp4
 10	[orion origin] Tempal：Item no Chikara [10] [1080p] [H265 AAC] [CHT_JPN].mp4
+11	[orion origin] Tempal：Item no Chikara [11] [1080p] [H265 AAC] [CHT_JPN].mp4
 1	[orion origin] Tengoku Daimakyou [01] [1080p] [H265 AAC] [CHS＆JPN].mp4
 2	[orion origin] Tengoku Daimakyou [02] [1080p] [H265 AAC] [CHS＆JPN].mp4
 3	[orion origin] Tengoku Daimakyou [03] [1080p] [H265 AAC] [CHS＆JPN].mp4
@@ -166494,6 +166505,9 @@ null	【OVA】幕末Rock 湯煙推理劇！溫泉怪事件！.mp4
 3	【TSDM字幕组】[学生会也有洞！][03][MKV][WEB-DL][HEVC 10bit 1080p AAC][简日双语内封][Seitokai ni mo Ana wa Aru!][生徒会にも穴はある！].mp4
 3	【TSDM字幕组】[学生会也有洞！][03][MP4][WEB-DL][AVC 8bit 1080p AAC][简日双语内嵌][Seitokai ni mo Ana wa Aru!][生徒会にも穴はある！].mp4
 3	【TSDM字幕组】[学生会也有洞！][03][MP4][WEB-DL][HEVC 10bit 1080p AAC][简日双语内嵌][Seitokai ni mo Ana wa Aru!][生徒会にも穴はある！].mp4
+4	【TSDM字幕组】[学生会也有洞！][04][MKV][WEB-DL][HEVC 10bit 1080p AAC][简日双语内封][Seitokai ni mo Ana wa Aru!][生徒会にも穴はある！].mp4
+4	【TSDM字幕组】[学生会也有洞！][04][MP4][WEB-DL][AVC 8bit 1080p AAC][简日双语内嵌][Seitokai ni mo Ana wa Aru!][生徒会にも穴はある！].mp4
+4	【TSDM字幕组】[学生会也有洞！][04][MP4][WEB-DL][HEVC 10bit 1080p AAC][简日双语内嵌][Seitokai ni mo Ana wa Aru!][生徒会にも穴はある！].mp4
 1	【TSDM字幕组】[脑洞学生会!][01][MKV][WEB-DL][HEVC 10bit 1080p AAC][简日双语内封]Even the Student Council Has Its Holes!][生徒会にも穴はある!].mp4
 1	【TSDM字幕组】[脑洞学生会!][01][MP4][WEB-DL][AVC 8bit 1080p AAC][简日双语内嵌]Even the Student Council Has Its Holes!][生徒会にも穴はある!].mp4
 1	【TSDM字幕组】[脑洞学生会!][01][MP4][WEB-DL][HEVC 10bit 1080p AAC][简日双语内嵌]Even the Student Council Has Its Holes!][生徒会にも穴はある!].mp4
