@@ -6734,6 +6734,7 @@ null	The Island.2018.WEB-DL.1080P.X264.AAC.Mandarin.CHS-ENG-52movieba.mp4
 7	The.Prince.of.Tennis.II.S05E07.The.Masked.Man.1080p.CR.WEB-DL.DUAL.AAC2.0.H.264.MSubs-ToonsHub.mp4
 8	The.Prince.of.Tennis.II.S05E08.Solely.Aim.for.Victory.1080p.CR.WEB-DL.DUAL.AAC2.0.H.264.MSubs-ToonsHub.mp4
 9	The.Prince.of.Tennis.II.S05E09.Unwavering.Desire.1080p.CR.WEB-DL.DUAL.AAC2.0.H.264.MSubs-ToonsHub.mp4
+10	The.Prince.of.Tennis.II.S05E10.Feelings.Towards.Doubles.1080p.CR.WEB-DL.DUAL.AAC2.0.H.264.MSubs-ToonsHub.mp4
 1	The.Seven.Knights.of.the.Marronnier.Kingdom.S01E01.The.Seven.Knights.1080p.AMZN.WEB-DL.DUAL.DDP2.0.H.264-VARYG.mp4
 2	The.Seven.Knights.of.the.Marronnier.Kingdom.S01E02.Spring.by.the.Lake.1080p.AMZN.WEB-DL.DUAL.DDP2.0.H.264-VARYG.mp4
 3	The.Seven.Knights.of.the.Marronnier.Kingdom.S01E03.Recklessness.1080p.AMZN.WEB-DL.DUAL.DDP2.0.H.264-VARYG.mp4
@@ -12933,6 +12934,7 @@ null	[ANi] D4DJ Double Mix - 特別篇 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 8	[ANi] 世界最強的魔女，就此開始 - 08 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 9	[ANi] 世界最強的魔女，就此開始 - 09 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 10	[ANi] 世界最強的魔女，就此開始 - 10 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
+11	[ANi] 世界最強的魔女，就此開始 - 11 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 1	[ANi] 世界盡頭的聖騎士 鐵鏽之山的君王 - 01 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 2	[ANi] 世界盡頭的聖騎士 鐵鏽之山的君王 - 02 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 3	[ANi] 世界盡頭的聖騎士 鐵鏽之山的君王 - 03 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
@@ -13087,6 +13089,7 @@ null	[ANi] D4DJ Double Mix - 特別篇 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 8	[ANi] 佐佐木與文鳥小嗶 Season 2 - 08 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 9	[ANi] 佐佐木與文鳥小嗶 Season 2 - 09 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 10	[ANi] 佐佐木與文鳥小嗶 Season 2 - 10 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
+11	[ANi] 佐佐木與文鳥小嗶 Season 2 - 11 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 1	[ANi] 你又被殺了呢，偵探大人 - 01 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 2	[ANi] 你又被殺了呢，偵探大人 - 02 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 3	[ANi] 你又被殺了呢，偵探大人 - 03 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
@@ -13167,6 +13170,7 @@ null	[ANi] D4DJ Double Mix - 特別篇 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 8	[ANi] 偵探已經，死了。Season 2 - 08 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 9	[ANi] 偵探已經，死了。Season 2 - 09 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 10	[ANi] 偵探已經，死了。Season 2 - 10 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
+11	[ANi] 偵探已經，死了。Season 2 - 11 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 1	[ANi] 偶像大師 灰姑娘女孩 U149 - 01 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 2	[ANi] 偶像大師 灰姑娘女孩 U149 - 02 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 3	[ANi] 偶像大師 灰姑娘女孩 U149 - 03 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
@@ -16558,6 +16562,7 @@ null	[ANi] 戰國妖狐 千魔混沌編​ - 特別篇 [1080P][Baha][WEB-DL][AAC
 9	[ANi] 新網球王子 U-17 WORLD CUP 世界盃決賽成員決定戰 - 09 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 10	[ANi] 新網球王子 U-17 WORLD CUP 世界盃決賽成員決定戰 - 10 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 11	[ANi] 新網球王子 U-17 WORLD CUP 世界盃決賽成員決定戰 - 11 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
+12	[ANi] 新網球王子 U-17 WORLD CUP 世界盃決賽成員決定戰 - 12 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 1	[ANi] 新網球王子 U-17 世界盃 - 01 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 2	[ANi] 新網球王子 U-17 世界盃 - 02 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 3	[ANi] 新網球王子 U-17 世界盃 - 03 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
@@ -17961,6 +17966,7 @@ null	[ANi] 無職轉生～到了異世界就拿出真本事 第二季 - 特別�
 8	[ANi] 獸王武神丹帝拜恩 - 08 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 9	[ANi] 獸王武神丹帝拜恩 - 09 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 10	[ANi] 獸王武神丹帝拜恩 - 10 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
+11	[ANi] 獸王武神丹帝拜恩 - 11 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 1	[ANi] 王牌酒保 Glass of God - 01 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 2	[ANi] 王牌酒保 Glass of God - 02 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 3	[ANi] 王牌酒保 Glass of God - 03 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
@@ -19906,6 +19912,7 @@ null	[ANi] 總之就是很可愛～制服～（僅限港澳台地區） - OVA [1
 9	[ANi] 轉生就是劍 第二季 - 09 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 10	[ANi] 轉生就是劍 第二季 - 10 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 11	[ANi] 轉生就是劍 第二季 - 11 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
+12	[ANi] 轉生就是劍 第二季 - 12 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 1	[ANi] 轉生後的大聖女，極力隱瞞聖女的身分 - 01 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 2	[ANi] 轉生後的大聖女，極力隱瞞聖女的身分 - 02 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 3	[ANi] 轉生後的大聖女，極力隱瞞聖女的身分 - 03 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
@@ -20228,6 +20235,7 @@ null	[ANi] 總之就是很可愛～制服～（僅限港澳台地區） - OVA [1
 20	[ANi] 重生者的魔法一定要特別 第二季 - 20 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 21	[ANi] 重生者的魔法一定要特別 第二季 - 21 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 22	[ANi] 重生者的魔法一定要特別 第二季 - 22 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
+23	[ANi] 重生者的魔法一定要特別 第二季 - 23 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 1	[ANi] 野原廣志 午餐的流派 - 01 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 2	[ANi] 野原廣志 午餐的流派 - 02 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 3	[ANi] 野原廣志 午餐的流派 - 03 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
@@ -45084,6 +45092,7 @@ null	[Dymy][Yowamushi Pedal Re Ride][BIG5][1280X720].mp4
 8	[Dynamis One] Aoki Denshou Welsh & Shedar - 08 (ABEMA 1920x1080 AVC AAC MKV) [6631617F].mp4
 9	[Dynamis One] Aoki Denshou Welsh & Shedar - 09 (ABEMA 1920x1080 AVC AAC MKV) [AABB7CD0].mp4
 10	[Dynamis One] Aoki Denshou Welsh & Shedar - 10 (ABEMA 1920x1080 AVC AAC MKV) [2BE2F486].mp4
+11	[Dynamis One] Aoki Denshou Welsh & Shedar - 11 (ABEMA 1920x1080 AVC AAC MKV) [18B6EBB4].mp4
 1	[Dynamis One] Apocalypse Hotel - 01 (ABEMA 1920x1080 AVC AAC MP4) [02D532D3].mp4
 2	[Dynamis One] Apocalypse Hotel - 02 (ABEMA 1920x1080 AVC AAC MP4) [04E90760].mp4
 3	[Dynamis One] Apocalypse Hotel - 03 (ABEMA 1920x1080 AVC AAC MP4) [881059AA].mp4
@@ -45218,6 +45227,7 @@ null	[Dymy][Yowamushi Pedal Re Ride][BIG5][1280X720].mp4
 8	[Dynamis One] Dark Summoner to Dekiteiru - 08 (ABEMA 1920x1080 AVC AAC MKV) [CEE55F5C].mp4
 9	[Dynamis One] Dark Summoner to Dekiteiru - 09 (ABEMA 1920x1080 AVC AAC MKV) [218F40CA].mp4
 10	[Dynamis One] Dark Summoner to Dekiteiru - 10 (ABEMA 1920x1080 AVC AAC MKV) [06BD95A6].mp4
+11	[Dynamis One] Dark Summoner to Dekiteiru - 11 (ABEMA 1920x1080 AVC AAC MKV) [B5DB4BAB].mp4
 1	[Dynamis One] Dekichau made Kon - 01 (ABEMA 1920x1080 AVC AAC MP4) [2D1EE260].mp4
 2	[Dynamis One] Dekichau made Kon - 02 (ABEMA 1920x1080 AVC AAC MP4) [B3A47AE3].mp4
 3	[Dynamis One] Dekichau made Kon - 03 (ABEMA 1920x1080 AVC AAC MP4) [1BEC0F2E].mp4
@@ -45626,6 +45636,7 @@ null	[Dymy][Yowamushi Pedal Re Ride][BIG5][1280X720].mp4
 10	[Dynamis One] Juuou Mujin Dandivine - 10 (ABEMA 1280x720 AVC AAC MKV) [35F7C677].mp4
 10	[Dynamis One] Juuou Mujin Dandivine - 10 (Baha 1920x1080 AVC AAC MP4) [08DF762F].mp4
 10	[Dynamis One] Juuou Mujin Dandivine - 10 (CR 1920x1080 AVC AAC MKV) [CB08CB3A].mp4
+11	[Dynamis One] Juuou Mujin Dandivine - 11 (Baha 1920x1080 AVC AAC MP4) [494B6FB7].mp4
 1	[Dynamis One] Kanojo no Tomodachi - 01 (ABEMA 1920x1080 AVC AAC MKV) [5A3A5170].mp4
 2	[Dynamis One] Kanojo no Tomodachi - 02 (ABEMA 1920x1080 AVC AAC MKV) [5DD9D9E4].mp4
 3	[Dynamis One] Kanojo no Tomodachi - 03 (ABEMA 1920x1080 AVC AAC MKV) [09A8924E].mp4
@@ -45636,6 +45647,7 @@ null	[Dymy][Yowamushi Pedal Re Ride][BIG5][1280X720].mp4
 8	[Dynamis One] Kanojo no Tomodachi - 08 (ABEMA 1920x1080 AVC AAC MKV) [84519254].mp4
 9	[Dynamis One] Kanojo no Tomodachi - 09 (ABEMA 1920x1080 AVC AAC MKV) [9C08EBD4].mp4
 10	[Dynamis One] Kanojo no Tomodachi - 10 (ABEMA 1920x1080 AVC AAC MKV) [88DADA83].mp4
+11	[Dynamis One] Kanojo no Tomodachi - 11 (ABEMA 1920x1080 AVC AAC MKV) [77E4460C].mp4
 1	[Dynamis One] Kanojo, Okarishimasu 4th Season - 01 (ABEMA 1920x1080 AVC AAC MP4) [48431173].mp4
 2	[Dynamis One] Kanojo, Okarishimasu 4th Season - 02 (ABEMA 1920x1080 AVC AAC MP4) [9473580F].mp4
 3	[Dynamis One] Kanojo, Okarishimasu 4th Season - 03 (ABEMA 1920x1080 AVC AAC MP4) [67F7E15F].mp4
@@ -46244,6 +46256,7 @@ null	[Dynamis One] NEET Kunoichi to Nazeka Dousei Hajimemashita - Ex.02 (ABEMA 1
 11	[Dynamis One] Tenipuri: U-17 Kesshou Member Ketteisen - 11 (ABEMA 1920x1080 AVC AAC MKV) [A7652C49].mp4
 11	[Dynamis One] Tenipuri: U-17 Kesshou Member Ketteisen - 11 (Baha 1920x1080 AVC AAC MP4) [865EEF2E].mp4
 11	[Dynamis One] Tenipuri: U-17 Kesshou Member Ketteisen - 11 (CR 1920x1080 AVC AAC MKV) [9053345A].mp4
+12	[Dynamis One] Tenipuri: U-17 Kesshou Member Ketteisen - 12 (Baha 1920x1080 AVC AAC MP4) [467BCB35].mp4
 1	[Dynamis One] Tetsunabe no Jan! - 01 (CR 1920x1080 AVC AAC MKV) [C5D18807].mp4
 2	[Dynamis One] Tetsunabe no Jan! - 02 (CR 1920x1080 AVC AAC MKV) [50C14DFF].mp4
 3	[Dynamis One] Tetsunabe no Jan! - 03 (CR 1920x1080 AVC AAC MKV) [AFA1EB86].mp4
@@ -135071,6 +135084,8 @@ null	[Sakurato] Pretty Derby Beginning of a New Era [AVC-8bit 1080p AAC][CHT].mp
 8	[Sakurato] Seitokai ni mo Ana wa Aru！ [08][HEVC-10bit 1080P AAC][CHS&CHT].mp4
 9	[Sakurato] Seitokai ni mo Ana wa Aru！ [09][AVC-8bit 1080P AAC][CHT].mp4
 9	[Sakurato] Seitokai ni mo Ana wa Aru！ [09][HEVC-10bit 1080P AAC][CHS&CHT].mp4
+10	[Sakurato] Seitokai ni mo Ana wa Aru！ [10][AVC-8bit 1080P AAC][CHT].mp4
+10	[Sakurato] Seitokai ni mo Ana wa Aru！ [10][HEVC-10bit 1080P AAC][CHS&CHT].mp4
 1	[Sakurato] Shachiku-san wa Youjo Yuurei ni Iyasaretai. [01][AVC-8bit 1080p AAC][CHT].mp4
 1	[Sakurato] Shachiku-san wa Youjo Yuurei ni Iyasaretai. [01][HEVC-10bit 1080p AAC][CHS&CHT].mp4
 2	[Sakurato] Shachiku-san wa Youjo Yuurei ni Iyasaretai. [02][AVC-8bit 1080p AAC][CHT].mp4
