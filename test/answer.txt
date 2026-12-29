@@ -5438,6 +5438,7 @@ null	Oushitsu Kyoushi Haine The Movie (2019)[Web-DL 1080p AVC AAC][GB][bilibili]
 7	PSYREN.S01E07.Melzez.Door.1080p.CR.WEB-DL.JPN.AAC2.0.H.264.MSubs-ToonsHub.mp4
 8	PSYREN.S01E08.Legacy.News.1080p.CR.WEB-DL.JPN.AAC2.0.H.264.MSubs-ToonsHub.mp4
 9	PSYREN.S01E09.Dolkey.1080p.CR.WEB-DL.JPN.AAC2.0.H.264.MSubs-ToonsHub.mp4
+10	PSYREN.S01E10.1080p.CR.WEB-DL.JPN.AAC2.0.H.264.MSubs-ToonsHub.mp4
 1	PV01.mp4
 2	PV02.mp4
 3	PV03.mp4
@@ -48524,6 +48525,7 @@ null	[Erai-raws] Lupin III vs Cats Eye - ONA [1080p AMZN WEB-DL AVC EAC3][MultiS
 7	[Erai-raws] Psyren - 07 [1080p CR WEB-DL AVC AAC][MultiSub][AF8F5A93].mp4
 8	[Erai-raws] Psyren - 08 [1080p CR WEB-DL AVC AAC][MultiSub][BA3C2DF0].mp4
 9	[Erai-raws] Psyren - 09 [1080p CR WEB-DL AVC AAC][MultiSub][1FFDB5CF].mp4
+10	[Erai-raws] Psyren - 10 [1080p CR WEBRip HEVC AAC][MultiSub][DA09A1D1].mp4
 1	[Erai-raws] Rilakkuma to Kaoru-san - 01 [720p HEVC][Multiple Subtitle].mp4
 2	[Erai-raws] Rilakkuma to Kaoru-san - 02 [720p HEVC][Multiple Subtitle].mp4
 3	[Erai-raws] Rilakkuma to Kaoru-san - 03 [720p HEVC][Multiple Subtitle].mp4
@@ -92747,6 +92749,7 @@ null	[Marukazoku][Character_Business_Journal][Chibi_Maruko-chan_Part_B][BIG5][10
 1559	[Marukazoku][Chibi Maruko-chan II][1559][2026.12.06][BIG5][1080P][MP4].mp4
 1560	[Marukazoku][Chibi Maruko-chan II][1560][2026.12.13][BIG5][1080P][MP4].mp4
 1561	[Marukazoku][Chibi Maruko-chan II][1561][2026.12.20][BIG5][1080P][MP4].mp4
+1562	[Marukazoku][Chibi Maruko-chan II][1562][2026.12.27][BIG5][1080P][MP4].mp4
 166	[Marukazoku][Chibi Maruko-chan II][166][1998.03.29][BIG5][1080P][MP4].mp4
 188	[Marukazoku][Chibi Maruko-chan II][188][1998.09.06][BIG5][1080P][MP4].mp4
 199	[Marukazoku][Chibi Maruko-chan II][199][1998.11.29][BIG5][1080P][MP4].mp4
@@ -101372,6 +101375,7 @@ null	[Nekomoe kissaten][Seishun Buta Yarou wa Yumemiru Shoujo no Yume o Minai][M
 9	[Nekomoe kissaten][Seitokai ni mo Ana wa Aru!][09][1080p][JPTC].mp4
 10	[Nekomoe kissaten][Seitokai ni mo Ana wa Aru!][10][1080p][JPTC].mp4
 11	[Nekomoe kissaten][Seitokai ni mo Ana wa Aru!][11][1080p][JPTC].mp4
+12	[Nekomoe kissaten][Seitokai ni mo Ana wa Aru!][12][1080p][JPTC].mp4
 1	[Nekomoe kissaten][Seiyuu Radio no Uraomote][01][1080p][JPTC].mp4
 2	[Nekomoe kissaten][Seiyuu Radio no Uraomote][02][1080p][JPTC].mp4
 3	[Nekomoe kissaten][Seiyuu Radio no Uraomote][03][1080p][JPTC].mp4
@@ -101898,6 +101902,13 @@ null	[Nekomoe kissaten][Sorairo Utility][1080p][JPTC].mp4
 36	[Nekomoe kissaten][Sousou no Frieren][36][1080p][JPTC].mp4
 37	[Nekomoe kissaten][Sousou no Frieren][37][1080p][JPTC].mp4
 38	[Nekomoe kissaten][Sousou no Frieren][38][1080p][JPTC].mp4
+1	[Nekomoe kissaten][Spirit Circle][01][1080p][JPTC].mp4
+2	[Nekomoe kissaten][Spirit Circle][02][1080p][JPTC].mp4
+3	[Nekomoe kissaten][Spirit Circle][03][1080p][JPSC].mp4
+4	[Nekomoe kissaten][Spirit Circle][04][1080p][JPSC].mp4
+5	[Nekomoe kissaten][Spirit Circle][05][1080p][JPSC].mp4
+6	[Nekomoe kissaten][Spirit Circle][06][1080p][JPSC].mp4
+7	[Nekomoe kissaten][Spirit Circle][07][1080p][JPSC].mp4
 1	[Nekomoe kissaten][Spy Room][01][1080p][JPTC].mp4
 1	[Nekomoe kissaten][Spy Room][01][720p][JPTC].mp4
 1	[Nekomoe kissaten][Spy Room][01][Pre-air][1080p][CHS].mp4
@@ -137515,6 +137526,7 @@ null	[Skymoon-Raws] Date A Bullet Movie - zenpen Dead or Bullet [BiliBili][WEB-D
 9	[Skymoon-Raws] Dragon Ball Super：Beerus - 09 [ViuTV][WEB-DL][CHT][SRT][1080p][AVC AAC].mp4
 10	[Skymoon-Raws] Dragon Ball Super：Beerus - 10 [ViuTV][WEB-DL][CHT][SRT][1080p][AVC AAC].mp4
 11	[Skymoon-Raws] Dragon Ball Super：Beerus - 11 [ViuTV][WEB-DL][CHT][SRT][1080p][AVC AAC].mp4
+12	[Skymoon-Raws] Dragon Ball Super：Beerus - 12 [ViuTV][WEB-DL][CHT][SRT][1080p][AVC AAC].mp4
 1	[Skymoon-Raws] Dragonball DaiMa - 01 [ViuTV][WEB-DL][CHT][SRT][1080p][AVC AAC].mp4
 2	[Skymoon-Raws] Dragonball DaiMa - 02 [ViuTV][WEB-DL][CHT][SRT][1080p][AVC AAC].mp4
 3	[Skymoon-Raws] Dragonball DaiMa - 03 [ViuTV][WEB-DL][CHT][SRT][1080p][AVC AAC].mp4
@@ -142351,6 +142363,7 @@ null	[SweetSub] Rakudai Majo - Fuuka to Yami no Majo [BDRip][1080P][AVC 8bit][CH
 8	[SweetSub] Shoushimin Series - 08 [WebRip][1080P][AVC 8bit][CHT].mp4
 9	[SweetSub] Shoushimin Series - 09 [WebRip][1080P][AVC 8bit][CHT].mp4
 10	[SweetSub] Shoushimin Series - 10 [WebRip][1080P][AVC 8bit][CHT].mp4
+1	[SweetSub] Spirit Circle - 01 [WebRip][1080P][AVC 8bit][CHT].mp4
 1	[SweetSub] Super Cub - 01 [WebRip][1080P][AVC 8bit][CHT][v2].mp4
 2	[SweetSub] Super Cub - 02 [WebRip][1080P][AVC 8bit][CHT].mp4
 3	[SweetSub] Super Cub - 03 [WebRip][1080P][AVC 8bit][CHT].mp4
@@ -147451,6 +147464,8 @@ null	[UHA-WINGS][Promare][movie][x264 1080P].mp4
 9	[UHA-WINGS][Seitokai ni mo Ana wa Aru][09][1080p HEVC][CHT].mp4
 10	[UHA-WINGS][Seitokai ni mo Ana wa Aru][10][1080p HEVC][CHS&CHT].mp4
 10	[UHA-WINGS][Seitokai ni mo Ana wa Aru][10][1080p HEVC][CHT].mp4
+11	[UHA-WINGS][Seitokai ni mo Ana wa Aru][11][1080p HEVC][CHS&CHT].mp4
+11	[UHA-WINGS][Seitokai ni mo Ana wa Aru][11][1080p HEVC][CHT].mp4
 1	[UHA-WINGS][Sentai Red Isekai de Boukensha ni Naru][01][x264 1080p][CHT].mp4
 2	[UHA-WINGS][Sentai Red Isekai de Boukensha ni Naru][02][x264 1080p][CHT].mp4
 3	[UHA-WINGS][Sentai Red Isekai de Boukensha ni Naru][03][x264 1080p][CHT].mp4
