@@ -7241,6 +7241,8 @@ null	Wanna. ～SpartanSex Spermax!!!～ 女→男! 白濁液無限中出し地�
 5	Welsh.and.Shedar.S01E05.1080p.AMZN.WEB-DL.DUAL.DDP2.0.H.264.MSubs-ToonsHub.mp4
 6	Welsh.and.Shedar.S01E06.1080p.AMZN.WEB-DL.DUAL.DDP2.0.H.264.MSubs-ToonsHub.mp4
 7	Welsh.and.Shedar.S01E07.1080p.NF.WEB-DL.DUAL.AAC2.0.H.264.MSubs-ToonsHub.mp4
+8	Welsh.and.Shedar.S01E08.1080p.NF.WEB-DL.DUAL.AAC2.0.H.264.MSubs-ToonsHub.mp4
+9	Welsh.and.Shedar.S01E09.1080p.NF.WEB-DL.DUAL.AAC2.0.H.264.MSubs-ToonsHub.mp4
 null	Wicked City (1987).mp4
 1	Winter Garden - 01 (BD 1024x576 x264 AAC).mp4
 2	Winter Garden - 02 (BD 1024x576 x264 AAC).mp4
@@ -11614,6 +11616,7 @@ null	[ANS-Union][Tenki no Ko][MOVIE][1080p][BDRip][CHT&JPN][H264 AAC].mp4
 13	[ANi] BanG Dream！YUME∞MITA - 13 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 10	[ANi] Battle Spirits 絕界之空 [10] - Re [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 11	[ANi] Battle Spirits 絕界之空 [11] - Re [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
+12	[ANi] Battle Spirits 絕界之空 [12] - Re [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 1	[ANi] Battle Spirits 絕界之空 [1] - Re [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 2	[ANi] Battle Spirits 絕界之空 [2] - Re [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 3	[ANi] Battle Spirits 絕界之空 [3] - Re [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
@@ -46191,6 +46194,7 @@ null	[Dynamis One] NEET Kunoichi to Nazeka Dousei Hajimemashita - Ex.02 (ABEMA 1
 36	[Dynamis One] Onegai AiPri - 36 (ABEMA 1920x1080 AVC AAC MKV) [62201397].mp4
 37	[Dynamis One] Onegai AiPri - 37 (ABEMA 1920x1080 AVC AAC MKV) [F719647E].mp4
 38	[Dynamis One] Onegai AiPri - 38 (ABEMA 1920x1080 AVC AAC MKV) [9B5F2E83].mp4
+39	[Dynamis One] Onegai AiPri - 39 (ABEMA 1920x1080 AVC AAC MKV) [E31A2438].mp4
 1	[Dynamis One] Osomatsu-san 4th Season - 01 (ABEMA 1920x1080 AVC AAC MP4) [D7AA5754].mp4
 2	[Dynamis One] Osomatsu-san 4th Season - 02 (ABEMA 1920x1080 AVC AAC MP4) [4DBB0754].mp4
 3	[Dynamis One] Osomatsu-san 4th Season - 03 (ABEMA 1920x1080 AVC AAC MP4) [20558523].mp4
@@ -46277,6 +46281,7 @@ null	[Dynamis One] NEET Kunoichi to Nazeka Dousei Hajimemashita - Ex.02 (ABEMA 1
 11	[Dynamis One] Seitokai ni mo Ana wa Aru! - 11 (ABEMA 1280x720 AVC AAC MKV) [A87741C2].mp4
 11	[Dynamis One] Seitokai ni mo Ana wa Aru! - 11 (B-Global 1920x1080 HEVC AAC MKV) [C8EFD38A].mp4
 11	[Dynamis One] Seitokai ni mo Ana wa Aru! - 11 (Baha 1920x1080 AVC AAC MP4) [1E1D5D37].mp4
+12	[Dynamis One] Seitokai ni mo Ana wa Aru! - 12 (ABEMA 1280x720 AVC AAC MKV) [33C133F9].mp4
 12	[Dynamis One] Seitokai ni mo Ana wa Aru! - 12 (B-Global 1920x1080 HEVC AAC MKV) [AD75BA5E].mp4
 12	[Dynamis One] Seitokai ni mo Ana wa Aru! - 12 (Baha 1920x1080 AVC AAC MP4) [156D7159].mp4
 11	[Dynamis One] Slime Taoshite 300-nen, Shiranai Uchi ni Level Max ni Nattemashita: Sono Ni - 11 (ABEMA 1920x1080 AVC AAC MP4) [5F3E9F7F].mp4
@@ -90343,6 +90348,7 @@ null	[Liuyun][Natsume Yuujinchou][OAD][BIG5][X264_AAC][720P].mp4
 9	[LoliHouse] Hotaru no Yomeiri - 09 [WebRip 1080p HEVC-10bit AAC SRTx2].mp4
 10	[LoliHouse] Hotaru no Yomeiri - 10 [WebRip 1080p HEVC-10bit AAC SRTx2].mp4
 11	[LoliHouse] Hotaru no Yomeiri - 11 [WebRip 1080p HEVC-10bit AAC SRTx2].mp4
+12	[LoliHouse] Hotaru no Yomeiri - 12 [WebRip 1080p HEVC-10bit AAC SRTx2].mp4
 1	[LoliHouse] Isekai Shikkaku - 01 [WebRip 1080p HEVC-10bit AAC SRTx2].mp4
 2	[LoliHouse] Isekai Shikkaku - 02 [WebRip 1080p HEVC-10bit AAC SRTx2].mp4
 3	[LoliHouse] Isekai Shikkaku - 03 [WebRip 1080p HEVC-10bit AAC SRTx2].mp4
@@ -101904,11 +101910,11 @@ null	[Nekomoe kissaten][Sorairo Utility][1080p][JPTC].mp4
 38	[Nekomoe kissaten][Sousou no Frieren][38][1080p][JPTC].mp4
 1	[Nekomoe kissaten][Spirit Circle][01][1080p][JPTC].mp4
 2	[Nekomoe kissaten][Spirit Circle][02][1080p][JPTC].mp4
-3	[Nekomoe kissaten][Spirit Circle][03][1080p][JPSC].mp4
-4	[Nekomoe kissaten][Spirit Circle][04][1080p][JPSC].mp4
-5	[Nekomoe kissaten][Spirit Circle][05][1080p][JPSC].mp4
-6	[Nekomoe kissaten][Spirit Circle][06][1080p][JPSC].mp4
-7	[Nekomoe kissaten][Spirit Circle][07][1080p][JPSC].mp4
+3	[Nekomoe kissaten][Spirit Circle][03][1080p][JPTC].mp4
+4	[Nekomoe kissaten][Spirit Circle][04][1080p][JPTC].mp4
+5	[Nekomoe kissaten][Spirit Circle][05][1080p][JPTC].mp4
+6	[Nekomoe kissaten][Spirit Circle][06][1080p][JPTC].mp4
+7	[Nekomoe kissaten][Spirit Circle][07][1080p][JPTC].mp4
 1	[Nekomoe kissaten][Spy Room][01][1080p][JPTC].mp4
 1	[Nekomoe kissaten][Spy Room][01][720p][JPTC].mp4
 1	[Nekomoe kissaten][Spy Room][01][Pre-air][1080p][CHS].mp4
@@ -142364,6 +142370,7 @@ null	[SweetSub] Rakudai Majo - Fuuka to Yami no Majo [BDRip][1080P][AVC 8bit][CH
 9	[SweetSub] Shoushimin Series - 09 [WebRip][1080P][AVC 8bit][CHT].mp4
 10	[SweetSub] Shoushimin Series - 10 [WebRip][1080P][AVC 8bit][CHT].mp4
 1	[SweetSub] Spirit Circle - 01 [WebRip][1080P][AVC 8bit][CHT].mp4
+2	[SweetSub] Spirit Circle - 02 [WebRip][1080P][AVC 8bit][CHT].mp4
 1	[SweetSub] Super Cub - 01 [WebRip][1080P][AVC 8bit][CHT][v2].mp4
 2	[SweetSub] Super Cub - 02 [WebRip][1080P][AVC 8bit][CHT].mp4
 3	[SweetSub] Super Cub - 03 [WebRip][1080P][AVC 8bit][CHT].mp4
@@ -166753,6 +166760,9 @@ null	【OVA】幕末Rock 湯煙推理劇！溫泉怪事件！.mp4
 4	【TSDM字幕组】[学生会也有洞！][04][MKV][WEB-DL][HEVC 10bit 1080p AAC][简日双语内封][Seitokai ni mo Ana wa Aru!][生徒会にも穴はある！].mp4
 4	【TSDM字幕组】[学生会也有洞！][04][MP4][WEB-DL][AVC 8bit 1080p AAC][简日双语内嵌][Seitokai ni mo Ana wa Aru!][生徒会にも穴はある！].mp4
 4	【TSDM字幕组】[学生会也有洞！][04][MP4][WEB-DL][HEVC 10bit 1080p AAC][简日双语内嵌][Seitokai ni mo Ana wa Aru!][生徒会にも穴はある！].mp4
+5	【TSDM字幕组】[学生会也有洞！][05][MKV][WEB-DL][HEVC 10bit 1080p AAC][简日双语内封][Seitokai ni mo Ana wa Aru!][生徒会にも穴はある！].mp4
+5	【TSDM字幕组】[学生会也有洞！][05][MP4][WEB-DL][AVC 8bit 1080p AAC][简日双语内嵌][Seitokai ni mo Ana wa Aru!][生徒会にも穴はある！].mp4
+5	【TSDM字幕组】[学生会也有洞！][05][MP4][WEB-DL][HEVC 10bit 1080p AAC][简日双语内嵌][Seitokai ni mo Ana wa Aru!][生徒会にも穴はある！].mp4
 1	【TSDM字幕组】[脑洞学生会!][01][MKV][WEB-DL][HEVC 10bit 1080p AAC][简日双语内封]Even the Student Council Has Its Holes!][生徒会にも穴はある!].mp4
 1	【TSDM字幕组】[脑洞学生会!][01][MP4][WEB-DL][AVC 8bit 1080p AAC][简日双语内嵌]Even the Student Council Has Its Holes!][生徒会にも穴はある!].mp4
 1	【TSDM字幕组】[脑洞学生会!][01][MP4][WEB-DL][HEVC 10bit 1080p AAC][简日双语内嵌]Even the Student Council Has Its Holes!][生徒会にも穴はある!].mp4
