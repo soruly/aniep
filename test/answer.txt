@@ -13236,6 +13236,7 @@ null	[ANi] D4DJ Double Mix - 特別篇 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 10	[ANi] 偵探已經，死了。Season 2 - 10 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 11	[ANi] 偵探已經，死了。Season 2 - 11 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 12	[ANi] 偵探已經，死了。Season 2 - 12 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
+13	[ANi] 偵探已經，死了。Season 2 - 13 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 1	[ANi] 偶像大師 灰姑娘女孩 U149 - 01 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 2	[ANi] 偶像大師 灰姑娘女孩 U149 - 02 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
 3	[ANi] 偶像大師 灰姑娘女孩 U149 - 03 [1080P][Baha][WEB-DL][AAC AVC][CHT].mp4
@@ -45619,6 +45620,7 @@ null	[Dymy][Yowamushi Pedal Re Ride][BIG5][1280X720].mp4
 10	[Dynamis One] Hotaru no Yomeiri - 10 (B-Global 1920x1080 HEVC AAC MKV) [7942C379].mp4
 10	[Dynamis One] Hotaru no Yomeiri - 10 (Baha 1920x1080 AVC AAC MP4) [8D9BC12F].mp4
 10	[Dynamis One] Hotaru no Yomeiri - 10 (CR 1920x1080 AVC AAC MKV) [16593948].mp4
+11	[Dynamis One] Hotaru no Yomeiri - 11 (ABEMA 1920x1080 AVC AAC MKV) [9B58C677].mp4
 11	[Dynamis One] Hotaru no Yomeiri - 11 (B-Global 1920x1080 HEVC AAC MKV) [B1C3D62A].mp4
 11	[Dynamis One] Hotaru no Yomeiri - 11 (Baha 1920x1080 AVC AAC MP4) [977B1DAF].mp4
 12	[Dynamis One] Hotaru no Yomeiri - 12 (ABEMA 1920x1080 AVC AAC MKV) [6FB7A578].mp4
@@ -46325,6 +46327,13 @@ null	[Dynamis One] NEET Kunoichi to Nazeka Dousei Hajimemashita - Ex.02 (ABEMA 1
 23	[Dynamis One] Sora wa Akai Kawa no Hotori - 23 (CR 1920x1080 AVC AAC MKV) [02FD1A75].mp4
 24	[Dynamis One] Sora wa Akai Kawa no Hotori - 24 (ABEMA 1920x1080 AVC AAC MKV) [3957276E].mp4
 24	[Dynamis One] Sora wa Akai Kawa no Hotori - 24 (Baha 1920x1080 AVC AAC MP4) [56ABA630].mp4
+1	[Dynamis One] Spirit Circle - 01 (ABEMA 1920x1080 AVC AAC MKV) [83F7AC95].mp4
+2	[Dynamis One] Spirit Circle - 02 (ABEMA 1920x1080 AVC AAC MKV) [2DE3B5C8].mp4
+3	[Dynamis One] Spirit Circle - 03 (ABEMA 1920x1080 AVC AAC MKV) [E92EC115].mp4
+4	[Dynamis One] Spirit Circle - 04 (ABEMA 1920x1080 AVC AAC MKV) [F4C76A3A].mp4
+5	[Dynamis One] Spirit Circle - 05 (ABEMA 1920x1080 AVC AAC MKV) [E30C2355].mp4
+6	[Dynamis One] Spirit Circle - 06 (ABEMA 1920x1080 AVC AAC MKV) [911B4352].mp4
+7	[Dynamis One] Spirit Circle - 07 (ABEMA 1920x1080 AVC AAC MKV) [C2141753].mp4
 1	[Dynamis One] TRIGUN STARGAZE - 01 (Baha 1920x1080 AVC AAC MP4) [3E8610B4].mp4
 2	[Dynamis One] TRIGUN STARGAZE - 02 (Baha 1920x1080 AVC AAC MP4) [A41DFC82].mp4
 3	[Dynamis One] TRIGUN STARGAZE - 03 (Baha 1920x1080 AVC AAC MP4) [CFAF56B8].mp4
@@ -139258,7 +139267,9 @@ null	[StrangeSub] お兄さん…おひとりですか？ [WebRip] [1080P HEVC-1
 7	[Studio GreenTea] Ao no Hako S2 [07][WebRip][HEVC-10bit 1080p AAC][JPTC].mp4
 8	[Studio GreenTea] Ao no Hako S2 [08][WebRip][HEVC-10bit 1080p AAC ASSx2].mp4
 8	[Studio GreenTea] Ao no Hako S2 [08][WebRip][HEVC-10bit 1080p AAC][JPTC].mp4
+9	[Studio GreenTea] Ao no Hako S2 [09][WebRip][HEVC-10bit 1080p AAC ASSx2].mp4
 9	[Studio GreenTea] Ao no Hako S2 [09][WebRip][HEVC-10bit 1080p AAC][JPTC].mp4
+10	[Studio GreenTea] Ao no Hako S2 [10][WebRip][HEVC-10bit 1080p AAC ASSx2].mp4
 10	[Studio GreenTea] Ao no Hako S2 [10][WebRip][HEVC-10bit 1080p AAC][JPTC].mp4
 1	[Studio GreenTea] Champignon no Majo [01][WebRip][HEVC-10bit 1080p AAC ASSx2].mp4
 1	[Studio GreenTea] Champignon no Majo [01][WebRip][HEVC-10bit 1080p AAC][JPTC].mp4
@@ -139740,6 +139751,7 @@ null	[Studio GreenTea] Zombie Land Saga Yumeginga Paradise [Movie][BDRip][HEVC-1
 8	[Studio GreenTea] Zombie Sagashitemasu [08][WebRip][HEVC-10bit 1080p AAC][JPTC].mp4
 9	[Studio GreenTea] Zombie Sagashitemasu [09][WebRip][HEVC-10bit 1080p AAC ASSx2].mp4
 9	[Studio GreenTea] Zombie Sagashitemasu [09][WebRip][HEVC-10bit 1080p AAC][JPTC].mp4
+10	[Studio GreenTea] Zombie Sagashitemasu [10][WebRip][HEVC-10bit 1080p AAC ASSx2].mp4
 10	[Studio GreenTea] Zombie Sagashitemasu [10][WebRip][HEVC-10bit 1080p AAC][JPTC].mp4
 11	[Studio GreenTea] Zombie Sagashitemasu [11][WebRip][HEVC-10bit 1080p AAC][JPTC].mp4
 2	[Studio GreenTea] ]This Monster Wants to Eat Me - Watashi wo Tabetai, Hitodenashi [02][WebRip][HEVC-10bit 1080p AAC ASSx2].mp4
@@ -159728,6 +159740,7 @@ null	[三明治擺爛組] 劇場編集版「Summer Pockets」空門蒼編 [繁�
 8	[云光字幕组] 学生会也有洞！ Seitokai ni mo Ana wa Aru! [08][简体双语][1080p]招募翻译.mp4
 9	[云光字幕组] 学生会也有洞！ Seitokai ni mo Ana wa Aru! [09][简体双语][1080p]招募翻译.mp4
 10	[云光字幕组] 学生会也有洞！ Seitokai ni mo Ana wa Aru! [10][简体双语][1080p]招募翻译.mp4
+11	[云光字幕组] 学生会也有洞！ Seitokai ni mo Ana wa Aru! [11][简体双语][1080p]招募翻译.mp4
 1	[云光字幕组] 总之就是非常可爱 S2 Tonikaku Kawaii S2 [01][简体双语][1080p]招募翻译.mp4
 1	[云光字幕组] 总之就是非常可爱 S2 Tonikaku Kawaii S2 [01v2][简体双语][1080p]招募翻译.mp4
 2	[云光字幕组] 总之就是非常可爱 S2 Tonikaku Kawaii S2 [02][简体双语][1080p]招募翻译.mp4
